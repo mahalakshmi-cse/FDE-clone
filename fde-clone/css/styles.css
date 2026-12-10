@@ -18,14 +18,14 @@ h1,h2,h3,h4{font-family:'Space Grotesk','Space grotesk Variable',system-ui,-appl
 a{color:inherit}
 img{max-width:100%;display:block}
 .wm-wrap{width:min(1200px,calc(100% - 40px));margin:0 auto}
-.wm-section{padding:90px 0;position:relative}
+.wm-section{padding:56px 0;position:relative}
 .wm-grad-text{background-image:linear-gradient(90deg,#f59a43,#ec3b87);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .wm-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(245,154,67,.45);padding:7px 14px;background:rgba(245,154,67,.08);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .wm-cut{clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
 .wm-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 30px;background:var(--cta);color:#fff;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:transform .2s,filter .2s;text-transform:uppercase;letter-spacing:.03em}
 .wm-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .wm-btn-dark{background:#000;color:#fff}
-.wm-sec-head{text-align:center;max-width:780px;margin:0 auto 58px}
+.wm-sec-head{text-align:center;max-width:780px;margin:0 auto 36px}
 .wm-sec-head h2{font-size:clamp(34px,4.4vw,56px);line-height:1.05;margin-top:18px}
 .wm-sec-head p{color:#dfe5f7;font-size:18px;margin:18px 0 0}
 
@@ -165,7 +165,7 @@ img{max-width:100%;display:block}
  .wm-footer .wm-r{text-align:center}
 }
 @media (max-width:600px){
- .wm-section{padding:72px 0}
+ .wm-section{padding:44px 0}
  .wm-hero{padding-top:44px}
  .wm-agenda{grid-template-columns:1fr}
  .wm-logos{grid-template-columns:1fr 1fr}
@@ -303,7 +303,7 @@ p.wm-limited{margin:14px 0 0}
 .usp-card p b{color:#fff}
 
 /* ===== v3 layout: calmer hero, program pillars, merged sections ===== */
-.wm-section{padding:96px 0}
+.wm-section{padding:56px 0}
 .wm-hero .wm-lead{margin-top:4px}
 .wm-hero .wm-facts{margin:32px 0 30px}
 .hero-note{display:flex;align-items:center;gap:10px;margin:18px 0 0;font-size:15px;color:#dfe5f7}
@@ -353,7 +353,7 @@ p.wm-limited{margin:14px 0 0}
  .stats-source{text-align:left}
 }
 @media (max-width:600px){
- .wm-section{padding:68px 0}
+ .wm-section{padding:44px 0}
  .pillar{padding:26px 22px 22px}
  .reward-strip{padding:20px}
  .sec-cta .wm-btn{width:100%}
@@ -381,8 +381,15 @@ p.wm-limited{margin:14px 0 0}
 .lg-card{background:#111216!important}
 .lg-card .form_form h2.heading-style-h5{color:#fff;margin:0 0 6px}
 .lg-form-sub{margin:0 0 20px;font-size:14.5px;color:#a9a9ac}
+
 .lg-step[hidden]{display:none!important}
 .lg-stepnote{margin:10px 0 0;text-align:center;font-size:12.5px;color:#8a8fa3}
+@media (min-width:601px){
+ .lg-fields{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:0}
+ .lg-fields .span-2{grid-column:1 / -1}
+ .lg-fields > .form_field-wrapper{min-width:0}
+ .lg-fields > .submit-btn,.lg-fields > .lg-stepnote,.lg-fields > .lg-trustnote{grid-column:1 / -1}
+}
 .lg-trustnote{margin:12px 0 0;text-align:center;font-size:13px;color:#a9b3d6}
 .form_select{cursor:pointer;color:#111216}
 .form_select:invalid{color:#6b6f80}
@@ -396,8 +403,15 @@ p.wm-limited{margin:14px 0 0}
 .marquee-track{display:flex;flex:0 0 auto;list-style:none;margin:0;padding:0;animation:lg-marquee 70s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes lg-marquee{to{transform:translateX(-100%)}}
-.logo-chip{flex:0 0 auto;width:150px;height:64px;margin-right:14px;background:#fff;display:grid;place-items:center;padding:12px 18px;border-radius:4px}
-.logo-chip img{display:block;width:100%;height:30px;object-fit:contain}
+.logo-chip{flex:0 0 auto;width:170px;height:70px;margin-right:14px;background:#fff;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border-radius:4px}
+.logo-chip img{display:block;width:auto;max-width:120px;height:42px;object-fit:contain}
+.logo-chip img.logo-big{max-width:132px;height:52px}
+.logo-chip img.logo-mid{max-width:54px;height:42px}
+.logo-chip.logo-xl-chip{padding:8px 10px}
+.logo-chip img.logo-xl{max-width:144px;height:54px}
+.logo-name{font-family:'Space Grotesk',Arial,sans-serif;font-size:14.5px;font-weight:700;color:#14151a;white-space:nowrap}
+.logo-chip.logo-text{padding:10px 12px}
+.logo-chip.logo-text .logo-name{white-space:normal;text-align:center;line-height:1.2;font-size:13.5px}
 .logo-chip img.logo-tall{height:44px}
 .logo-chip img.logo-mono{filter:brightness(0);height:20px}
 .logo-chip img[data-logo="tcs"]{transform:scale(1.6)}
@@ -471,6 +485,13 @@ p.wm-limited{margin:14px 0 0}
 .cmp td.cmp-us::before{content:"✓";color:#f59a43;font-weight:800;margin-right:10px}
 .cmp thead .cmp-us{color:#19234b;background:linear-gradient(90deg,#f59a43,#ec3b87);border-color:#f59a43}
 .cmp tbody tr:last-child .cmp-us{border-bottom:2px solid #f59a43}
+
+/* ===== Feature/content table (Why Brand Monk — live training) ===== */
+#comparison .cmp-wrap{max-width:740px}
+.cmp.feat{min-width:0;table-layout:fixed}
+.cmp.feat thead th:first-child,.cmp.feat tbody th{width:30%}
+.cmp.feat td{color:#dfe5f7}
+.cmp.feat td::before{content:none;margin:0}
 
 /* journey */
 .jr{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:jr;position:relative}
@@ -547,7 +568,7 @@ p.wm-limited{margin:14px 0 0}
 .aeo-answer strong{color:#f59a43}
 
 /* Curriculum 6-month grid */
-.curr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.curr-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .curr-card{background:#111216;border:1px solid #53618a;padding:26px 24px;position:relative;display:flex;flex-direction:column;gap:12px;transition:transform .25s,border-color .25s;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
 .curr-card:hover{transform:translateY(-3px);border-color:#f59a43}
 .curr-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -567,15 +588,19 @@ p.wm-limited{margin:14px 0 0}
 .cmp-role .cmp-us{font-weight:600;color:#fff}
 
 /* Eligibility / Audience cards */
-.who-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .who-card{background:#111216;border:1px solid #53618a;padding:24px 22px;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);transition:border-color .25s}
 .who-card:hover{border-color:#f59a43}
 .who-card h3{font-size:19px;margin:0 0 8px;color:#fff}
 .who-card p{margin:0;font-size:14.5px;color:#c9d1ec;line-height:1.55}
 .who-tag{display:inline-block;margin-bottom:10px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f59a43}
+.who-note{margin-top:12px!important;padding-top:12px;border-top:1px solid rgba(83,97,138,.6);font-size:13px!important;color:#a9b3d6!important;font-style:italic}
+.who-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.who-list li{position:relative;padding-left:22px;font-size:14.5px;color:#c9d1ec;line-height:1.45}
+.who-list li::before{content:"✓";position:absolute;left:0;top:2px;width:16px;height:16px;display:grid;place-items:center;background:rgba(245,154,67,.15);color:#f59a43;font-weight:800;font-size:10px}
 
 /* India Market, Salary & Campuses */
-.market-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.market-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
 .market-card{background:#111216;border:1px solid #53618a;padding:24px 20px;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
 .market-card b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:32px;line-height:1.1;color:#f59a43;margin-bottom:8px}
 .market-card h3{font-size:16px;color:#fff;margin:0 0 6px}
@@ -627,7 +652,10 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
 .wm-callbtn:focus-visible{outline:3px solid #ffb26b;outline-offset:3px}
 @keyframes wm-ring{0%{box-shadow:0 0 0 0 rgba(245,154,67,.55)}70%{box-shadow:0 0 0 12px rgba(245,154,67,0)}100%{box-shadow:0 0 0 0 rgba(245,154,67,0)}}
 .wm-banner{width:min(1200px,calc(100% - 24px));margin:14px auto 0;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border-radius:12px;background:linear-gradient(90deg,#1b2a66,#2d3f8f 50%,#1b2a66);color:#fff;font-weight:700;font-size:15px;text-align:center;box-shadow:0 8px 24px rgba(20,32,74,.35)}
+.wm-banner{position:relative}
 .wm-banner svg{width:20px;height:20px;flex:0 0 auto;color:#ffb26b}
+.wm-banner .wm-brand{position:absolute;left:10px;top:50%;transform:translateY(-50%)}
+.wm-banner .wm-brand img{height:30px;padding:3px 7px}
 #wm-rot{transition:opacity .3s ease}
 #wm-rot.is-hidden{opacity:0}
 .wm-callword{display:inline-block;min-width:72px;text-align:left;transition:opacity .35s ease,transform .35s ease}
@@ -689,7 +717,7 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
   #program,#fde-vs-roles,#eligibility,#india-fde,#how{display:none}
 
   /* tighter vertical rhythm on phones: adjacent sections no longer stack 72px + 72px */
-  .wm-section{padding:48px 0}
+  .wm-section{padding:40px 0}
   .wm-why-art{display:none}
   .m-more{display:block;margin:8px 16px 36px;padding:16px 18px;text-align:center;background:#f59a43;color:#19234b;font-weight:800;font-size:14px;line-height:1.4;text-decoration:none;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
 
@@ -727,7 +755,7 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
   .cmp td{width:35%;color:#c9d1ec}
   .cmp td::before{margin-right:4px;font-size:11px}
   .cmp td.cmp-us{background:rgba(245,154,67,.12);color:#fff;font-weight:600}
-  .cmp tbody tr:nth-child(2),.cmp tbody tr:nth-child(5),.cmp tbody tr:nth-child(6){display:none}
+  .cmp:not(.feat) tbody tr:nth-child(2),.cmp:not(.feat) tbody tr:nth-child(5),.cmp:not(.feat) tbody tr:nth-child(6){display:none}
 
   /* footer: logo and campuses full width, the two link lists side by side, tighter type */
   .ft{padding-top:40px}
@@ -843,9 +871,27 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
    Phone-only (<=600px); desktop keeps its paragraph and layout. ===== */
 .hm-only{display:none}
 .lg-dyn[hidden]{display:none}
+/* hero CTA buttons: visible on all screens, styled like the mobile variant */
+.hm-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 24px}
+.hm-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;box-sizing:border-box;font-family:'Inter',system-ui,sans-serif;font-size:14px;line-height:1;font-weight:700;letter-spacing:.02em;white-space:nowrap;text-decoration:none;cursor:pointer;transition:filter .15s,transform .15s}
+.hm-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.hm-btn-dark{background:#000;color:#fff;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.hm-btn-light{background:#fff;color:#19234b;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.hm-btn:focus-visible{outline:3px solid #ffb26b;outline-offset:3px}
 /* role diagram under the "What is an FDE" panel */
 .wm-role-fig{max-width:560px;margin:0 auto 56px;padding:0}
 .wm-role-fig img{display:block;width:100%;height:auto;border-radius:12px}
+
+/* certification: certificate + testimonial video side by side */
+.cert-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;max-width:980px;margin:0 auto 56px}
+.cert-split .cert-fig{max-width:none;margin:0}
+.cert-video{margin:0}
+.cert-video-label{display:block;margin-bottom:14px;font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;font-weight:700;line-height:1.25;color:#fff}
+.cert-video video{display:block;width:100%;aspect-ratio:1024/724;object-fit:contain;border-radius:12px;background:#0d0f16}
+@media (max-width:800px){
+  .cert-split{grid-template-columns:1fr;gap:20px}
+  .cert-video-label{font-size:18px}
+}
 /* stat tiles: the page loads "Space Grotesk", not "Space grotesk Variable", so the numbers fell back to Arial */
 .wm-stat-tile b{font-family:'Space Grotesk','Space grotesk Variable',system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
 @media (max-width:600px){
@@ -856,9 +902,8 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
   .dk-only{display:none !important}
   .hm-only{display:block}
 
-  /* phones: no top urgency banner (hero moves up) and no Download Brochure / Explore the Course buttons */
+  /* phones: no top urgency banner (hero moves up) */
   .wm-banner{display:none}
-  .hm-ctas{display:none !important}
 
   /* headline: heavier sans, tighter tracking; gradient kept on phones too */
   .lg-hero .lg-copy > h1{order:2;font-size:34px;line-height:1.1;margin:12px 0 16px;text-wrap:balance}
@@ -906,7 +951,7 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
   .wm-form-body{padding:22px 14px 0}
   .wm-form-bar{font-size:15px;padding:13px 12px}
   .form_form .hm-cohort{font-size:17px;margin:0 0 18px}
-  .lg-fields{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:0}
+  .lg-fields{display:grid;grid-template-columns:1fr;column-gap:10px;row-gap:0}
   .lg-fields > .form_field-wrapper,.lg-dyn > .form_field-wrapper{min-width:0;margin-bottom:16px;gap:6px}
   .lg-fields .span-2{grid-column:1 / -1}
   .lg-dyn{display:contents}
@@ -935,7 +980,7 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
    Replaces the long four-column footer. Phones get two columns and keep room for the sticky CTA bar. */
 
 .ft.ft-slim{background:#0b0d13;border-top:1px solid #53618a;color:#a3a3b2;font-size:14px;padding:48px 0 0}
-.ft-slim .fs-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px 40px;align-items:start}
+.ft-slim .fs-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px 40px;align-items:start}
 .ft-slim .fs-logo{height:44px;width:auto;background:#fff;padding:6px 10px;border-radius:6px;margin:0 0 14px}
 .ft-slim .fs-brand p{margin:0;font-size:13px;line-height:1.6;color:#9ea8c9;max-width:36ch}
 .ft-slim h3{font-family:'Space Grotesk','Space grotesk Variable',system-ui,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f59a43;margin:0 0 12px}
@@ -1007,26 +1052,20 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
 #what-is-fde .aeo-answer{background:rgba(255,255,255,.04);border-color:rgba(83,97,138,.8);border-left-color:#f59a43}
 #what-is-fde .aeo-answer p{color:#dfe5f7;text-align:left}
 
-/* ===== "Other FDE Academies vs Brand Monk" table on phones: stays a table, aligned, ours highlighted ===== */
-@media (max-width:600px){
-  #comparison .cmp{table-layout:fixed}
-  #comparison .cmp thead th:first-child,#comparison .cmp tbody th{width:25%}
-  #comparison .cmp thead th:nth-child(2),#comparison .cmp td:not(.cmp-us){width:34%}
-  #comparison .cmp thead th.cmp-us,#comparison .cmp td.cmp-us{width:41%}
-  #comparison .cmp thead th{vertical-align:bottom;padding:10px 8px;font-size:10.5px;line-height:1.3;letter-spacing:.03em;border-bottom:2px solid #53618a}
-  #comparison .cmp thead th.cmp-us{color:#19234b;font-weight:800;border-left:2px solid #f59a43;border-right:2px solid #f59a43;border-bottom-color:#f59a43}
-  #comparison .cmp tbody th{padding:12px 6px 12px 0}
-  #comparison .cmp td{position:relative;padding:12px 8px 12px 24px}
-  #comparison .cmp td::before{position:absolute;left:8px;top:12px;margin:0;font-size:11px;line-height:1.4}
-  #comparison .cmp td.cmp-us{background:rgba(245,154,67,.16);color:#fff;font-weight:700}
-  #comparison .cmp-hl{display:inline;padding:1px 5px;font-size:12px;line-height:1.7}
-  /* the six strongest rows only */
-  #comparison .cmp tbody tr:nth-child(2),#comparison .cmp tbody tr:nth-child(5),#comparison .cmp tbody tr:nth-child(6){display:none}
+/* why video editing: image + text side by side, equal columns */
+.skill-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;max-width:1000px;margin:0 auto}
+.skill-split .wm-role-fig{max-width:none;margin:0}
+.skill-split .aeo-answer{max-width:none;margin:0}
+@media (max-width:800px){
+  .skill-split{grid-template-columns:1fr;gap:20px}
 }
-@media (min-width:601px){
-  /* desktop: wrapped lines start under the text, not under the ✓ / ✕ */
-  #comparison .cmp td{position:relative;padding-left:46px}
-  #comparison .cmp td::before{position:absolute;left:20px;top:16px;margin:0}
+
+/* ===== Feature/content table on phones: two compact columns ===== */
+@media (max-width:600px){
+  #comparison .cmp thead th:first-child,#comparison .cmp tbody th{width:32%}
+  #comparison .cmp thead th{vertical-align:bottom;padding:10px 8px;border-bottom:2px solid #53618a}
+  #comparison .cmp tbody th{padding:12px 6px 12px 0}
+  #comparison .cmp td{padding:12px 8px}
 }
 
 /* ---------- Bonuses: auto-scrolling rows ---------- */
